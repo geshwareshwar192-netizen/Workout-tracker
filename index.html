@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <title>CalmTrack — 5-Day Workout Tracker</title>
+  <title>CalmTrack — 7-Day Workout Tracker</title>
 
   <!-- Standalone Mobile App (PWA) Meta Tags -->
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -271,8 +271,8 @@
         </div>
       </div>
 
-      <!-- 5-Day Selector Tabs -->
-      <div id="day-tabs" class="grid grid-cols-5 gap-1.5 mb-2.5">
+      <!-- 7-Day Selector Tabs -->
+      <div id="day-tabs" class="grid grid-cols-7 gap-1 mb-2.5">
         <!-- Rendered by JS -->
       </div>
 
@@ -631,13 +631,21 @@
   <!-- ==================== APPLICATION LOGIC ==================== -->
   <script>
     // =========================================================================
-    // 1. EXACT 5-DAY WORKOUT ROUTINE DATA
+    // 1. EXACT 7-DAY WEEKLY WORKOUT & RECOVERY SCHEDULE
     // =========================================================================
     const WORKOUT_PLAN = [
       {
+        day: 7,
+        shortTitle: 'Mon',
+        title: 'Monday: Complete Rest Day',
+        warmup: null,
+        restDayMessage: 'Today is a complete rest day. Give your muscles, joints, and nervous system time to fully recover—hydration, good sleep, and light walking are plenty. If you decide to do something extra, you can still add it below.',
+        exercises: []
+      },
+      {
         day: 1,
-        shortTitle: 'Day 1',
-        title: 'Day 1: Upper Body (Heavy Chest, Upper Back, Shoulder Rotation & Neck)',
+        shortTitle: 'Tue',
+        title: 'Tuesday (Day 1): Upper Body & Dance Fitness',
         warmup: {
           durationSec: 240,
           text: 'Banded Cuban rotations + Scapular wall slides (2 × 10).',
@@ -727,13 +735,26 @@
             restSec: 60,
             superset: false,
             cue: ''
+          },
+          {
+            id: 'd1_e8',
+            name: 'Dance Fitness',
+            targetSets: 1,
+            repRange: '30–45 mins',
+            defaultReps: 30,
+            defaultWeight: 0,
+            rir: 'Cardio / Fun',
+            restSec: 60,
+            superset: false,
+            isDuration: true,
+            cue: 'Keep it loose and enjoyable—great for cardio conditioning, rhythm, and active hip/shoulder mobility.'
           }
         ]
       },
       {
         day: 2,
-        shortTitle: 'Day 2',
-        title: 'Day 2: Lower Body (Anterior Chain, Adductors/Abductors & Hip Rotation)',
+        shortTitle: 'Wed',
+        title: 'Wednesday (Day 2): Lower Body (Anterior Chain, Adductors/Abductors & Hip Rotation)',
         warmup: {
           durationSec: 240,
           text: '90/90 Hip External Rotation Switch + Cossack Squat PRYs (2 × 8/side).',
@@ -815,9 +836,43 @@
         ]
       },
       {
+        day: 6,
+        shortTitle: 'Thu',
+        title: 'Thursday: Active Recovery (Swimming & Yoga)',
+        warmup: null,
+        exercises: [
+          {
+            id: 'd6_e1',
+            name: 'Swimming',
+            targetSets: 1,
+            repRange: '20–30 mins',
+            defaultReps: 30,
+            defaultWeight: 0,
+            rir: 'Easy Pace',
+            restSec: 60,
+            superset: false,
+            isDuration: true,
+            cue: 'Keep the pace relaxed and rhythmic—great for low-impact blood flow, lung capacity, and shoulder decompression.'
+          },
+          {
+            id: 'd6_e2',
+            name: 'Yoga',
+            targetSets: 1,
+            repRange: '20–30 mins',
+            defaultReps: 25,
+            defaultWeight: 0,
+            rir: 'Restorative',
+            restSec: 60,
+            superset: false,
+            isDuration: true,
+            cue: 'Focus on gentle thoracic/chest openers for rounded shoulders and pigeon or 90/90 poses for hip external rotation.'
+          }
+        ]
+      },
+      {
         day: 3,
-        shortTitle: 'Day 3',
-        title: 'Day 3: Push & Shoulder Cap / Neck Specialization',
+        shortTitle: 'Fri',
+        title: 'Friday (Day 3): Push & Shoulder Cap / Neck Specialization',
         warmup: {
           durationSec: 240,
           text: 'Open-Book Thoracic Rotations (or Foam Roller Thoracic Extensions) + Banded Pull-Aparts with External Rotation (2 × 10–12 each).',
@@ -912,8 +967,8 @@
       },
       {
         day: 4,
-        shortTitle: 'Day 4',
-        title: 'Day 4: Pull & Postural Armor (Rear Delts, Lower Traps, Forearms & Abs)',
+        shortTitle: 'Sat',
+        title: 'Saturday (Day 4): Pull, Postural Armor & Dance Fitness',
         warmup: {
           durationSec: 240,
           text: 'Dead Hang Scapular Pull-Ups (or Banded Scapular Depressions) + Wide-Grip Banded Shoulder Dislocates (2 × 10 each).',
@@ -991,13 +1046,26 @@
             restSec: 60,
             superset: false,
             cue: ''
+          },
+          {
+            id: 'd4_e7',
+            name: 'Dance Fitness',
+            targetSets: 1,
+            repRange: '30–45 mins',
+            defaultReps: 30,
+            defaultWeight: 0,
+            rir: 'Cardio / Fun',
+            restSec: 60,
+            superset: false,
+            isDuration: true,
+            cue: 'Keep it loose and enjoyable—great for cardio conditioning, rhythm, and active hip/shoulder mobility.'
           }
         ]
       },
       {
         day: 5,
-        shortTitle: 'Day 5',
-        title: 'Day 5: Legs (Glutes, Hip External Rotation & Weak-Point Finisher)',
+        shortTitle: 'Sun',
+        title: 'Sunday (Day 5): Legs (Glutes, Hip Ext. Rotation) & Dance Fitness',
         warmup: {
           durationSec: 240,
           text: '90/90 Hip External Rotation Lift-Offs (or Active Clamshells) + Banded Glute Bridges with Knee Abduction (2 × 10/side & 2 × 12).',
@@ -1087,6 +1155,19 @@
             restSec: 60,
             superset: false,
             cue: ''
+          },
+          {
+            id: 'd5_e8',
+            name: 'Dance Fitness',
+            targetSets: 1,
+            repRange: '30–45 mins',
+            defaultReps: 30,
+            defaultWeight: 0,
+            rir: 'Cardio / Fun',
+            restSec: 60,
+            superset: false,
+            isDuration: true,
+            cue: 'Keep it loose and enjoyable—great for cardio conditioning, rhythm, and active hip/shoulder mobility.'
           }
         ]
       }
@@ -1384,6 +1465,7 @@
     }
 
     function updateProgress() {
+      const plan = WORKOUT_PLAN.find(p => p.day === state.currentDay);
       const dayData = state.days[state.currentDay];
 
       let completedSets = 0;
@@ -1395,6 +1477,12 @@
         totalSets += exState.sets.length;
         completedSets += exState.sets.filter(s => s.done).length;
       });
+
+      if (totalSets === 0 && plan && plan.restDayMessage) {
+        document.getElementById('progress-text').textContent = 'Rest & Recover';
+        document.getElementById('progress-bar').style.width = '100%';
+        return;
+      }
 
       const pct = totalSets === 0 ? 100 : Math.round((completedSets / totalSets) * 100);
       document.getElementById('progress-text').textContent = `${completedSets} / ${totalSets} sets (${pct}%)`;
@@ -1784,12 +1872,16 @@
       const focusNav = document.getElementById('focus-nav');
       if (state.focusMode) {
         focusBtn.className = 'h-11 px-3 rounded-xl text-xs font-semibold flex items-center gap-1.5 border transition-all active:scale-95 bg-teal-600 dark:bg-teal-500 border-transparent text-white dark:text-slate-950';
-        focusNav.classList.remove('hidden');
         const items = getFocusItems();
-        if (state.focusIndex >= items.length) state.focusIndex = Math.max(0, items.length - 1);
-        document.getElementById('focus-counter').textContent = `Step ${state.focusIndex + 1} of ${items.length}`;
-        document.getElementById('btn-focus-prev').disabled = state.focusIndex === 0;
-        document.getElementById('btn-focus-next').disabled = state.focusIndex === items.length - 1;
+        if (items.length === 0) {
+          focusNav.classList.add('hidden');
+        } else {
+          focusNav.classList.remove('hidden');
+          if (state.focusIndex >= items.length) state.focusIndex = Math.max(0, items.length - 1);
+          document.getElementById('focus-counter').textContent = `Step ${state.focusIndex + 1} of ${items.length}`;
+          document.getElementById('btn-focus-prev').disabled = state.focusIndex === 0;
+          document.getElementById('btn-focus-next').disabled = state.focusIndex === items.length - 1;
+        }
       } else {
         focusBtn.className = 'h-11 px-3 rounded-xl text-xs font-semibold flex items-center gap-1.5 border transition-all active:scale-95 bg-warmcard dark:bg-slatecard border-warmborder dark:border-slateborder text-slate-700 dark:text-slate-200';
         focusNav.classList.add('hidden');
@@ -1893,8 +1985,29 @@
 
     function renderExercises() {
       const container = document.getElementById('exercises-container');
+      const plan = WORKOUT_PLAN.find(p => p.day === state.currentDay);
       const dayData = state.days[state.currentDay];
       const allDayExercises = getExercisesForDay(state.currentDay);
+
+      let restBannerHtml = '';
+      if (plan && plan.restDayMessage) {
+        restBannerHtml = `
+          <div class="rounded-2xl p-5 sm:p-6 bg-warmcard dark:bg-slatecard border border-teal-500/30 dark:border-teal-400/30 text-center">
+            <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-teal-500/15 text-teal-600 dark:text-teal-400 flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+              </svg>
+            </div>
+            <span class="inline-block px-2.5 py-0.5 rounded-md text-[11px] font-bold uppercase tracking-wider bg-teal-500/15 text-teal-700 dark:text-teal-300 mb-2">
+              Complete Rest Day
+            </span>
+            <h2 class="text-base font-bold text-slate-900 dark:text-white mb-2">No Scheduled Workouts Today</h2>
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed max-w-md mx-auto">
+              ${escapeHtml(plan.restDayMessage)}
+            </p>
+          </div>
+        `;
+      }
 
       let exercisesToRender = allDayExercises;
 
@@ -1902,13 +2015,13 @@
         const items = getFocusItems();
         const activeItem = items[state.focusIndex];
         if (!activeItem || activeItem.type !== 'exercise') {
-          container.innerHTML = '';
+          container.innerHTML = restBannerHtml;
           return;
         }
         exercisesToRender = allDayExercises.filter(e => e.id === activeItem.id);
       }
 
-      container.innerHTML = exercisesToRender.map(ex => {
+      container.innerHTML = restBannerHtml + exercisesToRender.map(ex => {
         const exState = dayData.exercises[ex.id];
         const doneCount = exState.sets.filter(s => s.done).length;
         const totalCount = exState.sets.length;
@@ -1988,7 +2101,7 @@
               <div class="grid grid-cols-[28px_1fr_1fr_48px] gap-2 px-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
                 <div class="text-center">Set</div>
                 <div class="text-center">Weight (kg)</div>
-                <div class="text-center">Reps</div>
+                <div class="text-center">${ex.isDuration ? 'Mins' : 'Reps'}</div>
                 <div class="text-center">Done</div>
               </div>
 
@@ -2362,13 +2475,15 @@
       state.history.forEach(entry => {
         const d = new Date(entry.date);
         const dateStr = isNaN(d.getTime()) ? entry.date : d.toISOString().slice(0, 10);
+        const plan = WORKOUT_PLAN.find(p => p.day === entry.day);
+        const dayLabel = plan ? plan.shortTitle : `Day ${entry.day}`;
         entry.exercises.forEach(ex => {
           ex.sets.forEach((s, idx) => {
             const w = Number(s.weight) || 0;
             const r = Number(s.reps) || 0;
             rows.push([
               dateStr,
-              `Day ${entry.day}`,
+              dayLabel,
               entry.title,
               ex.name,
               idx + 1,
@@ -2487,7 +2602,7 @@
         const iconSvg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='112' fill='#0b1120'/><circle cx='256' cy='256' r='160' fill='none' stroke='#14b8a6' stroke-width='36'/><path d='M186 262l48 48 96-104' fill='none' stroke='#14b8a6' stroke-width='38' stroke-linecap='round' stroke-linejoin='round'/></svg>`;
         const iconUrl = 'data:image/svg+xml,' + encodeURIComponent(iconSvg);
         const manifest = {
-          name: 'CalmTrack — 5-Day Workout Tracker',
+          name: 'CalmTrack — 7-Day Workout Tracker',
           short_name: 'CalmTrack',
           start_url: window.location.href,
           display: 'standalone',
@@ -2521,6 +2636,7 @@
       d1_e5: 'face_pull',
       d1_e6: 'ext_rotation',
       d1_e7: 'neck_curl',
+      d1_e8: 'dance_fitness',
       d2_e1: 'squat',
       d2_e2: 'leg_extension',
       d2_e3: 'hip_adduction',
@@ -2540,13 +2656,17 @@
       d4_e4: 'rear_delt_fly',
       d4_e5: 'bicep_curl',
       d4_e6: 'cable_crunch',
+      d4_e7: 'dance_fitness',
       d5_e1: 'hinge_rdl',
       d5_e2: 'split_squat',
       d5_e3: 'leg_curl',
       d5_e4: 'hip_abduction',
       d5_e5: 'hip_ext_rot',
       d5_e6: 'lateral_raise',
-      d5_e7: 'ab_rollout'
+      d5_e7: 'ab_rollout',
+      d5_e8: 'dance_fitness',
+      d6_e1: 'swimming',
+      d6_e2: 'yoga'
     };
 
     const DEMO_META = {
@@ -2662,6 +2782,18 @@
         badge: 'Anti-Extension Core',
         cues: ['Tuck tailbone slightly (posterior pelvic tilt) before rolling out.', 'Go only as far as you can keep your lower back from sagging.']
       },
+      swimming: {
+        badge: 'Active Recovery Cardio',
+        cues: ['Keep strokes long, smooth, and relaxed—no need to sprint.', 'Focus on steady breathing and letting water decompress your shoulders and hips.']
+      },
+      yoga: {
+        badge: 'Mobility & Recovery',
+        cues: ['Move gently into chest/thoracic openers to counter rounded shoulders.', 'Spend extra breaths in pigeon, butterfly, or 90/90 stretches for hip external rotation.']
+      },
+      dance_fitness: {
+        badge: 'Cardio & Rhythm',
+        cues: ['Keep shoulders relaxed and knees soft while moving to the beat.', 'Treat it as fun conditioning—focus on flow and energy over perfection.']
+      },
       generic: {
         badge: 'Controlled Tempo',
         cues: ['Move smoothly through a pain-free, full range of motion.', 'Control the lowering phase (2–3s) and pause briefly at peak contraction.']
@@ -2671,6 +2803,9 @@
     function getDemoKey(ex) {
       if (EXERCISE_DEMO_MAP[ex.id]) return EXERCISE_DEMO_MAP[ex.id];
       const n = (ex.name || '').toLowerCase();
+      if (n.includes('swim')) return 'swimming';
+      if (n.includes('yoga')) return 'yoga';
+      if (n.includes('dance')) return 'dance_fitness';
       if (n.includes('incline') && n.includes('press')) return 'press_incline';
       if (n.includes('bench') || n.includes('chest press')) return 'press_flat';
       if (n.includes('overhead') && n.includes('press')) return 'overhead_press';
