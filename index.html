@@ -90,12 +90,147 @@
     .safe-bottom {
       padding-bottom: env(safe-area-inset-bottom, 0px);
     }
+
+    /* ==================== BUILT-IN ANIMATED VECTOR DEMO KEYFRAMES ==================== */
+    .demo-paused * {
+      animation-play-state: paused !important;
+    }
+
+    @keyframes demoPressY {
+      0%, 100% { transform: translateY(0px); }
+      45%, 55% { transform: translateY(-42px); }
+    }
+    @keyframes demoInclinePress {
+      0%, 100% { transform: translate(0px, 0px); }
+      45%, 55% { transform: translate(12px, -38px); }
+    }
+    @keyframes demoRowPull {
+      0%, 100% { transform: translateX(0px); }
+      45%, 55% { transform: translateX(-34px); }
+    }
+    @keyframes demoPullDown {
+      0%, 100% { transform: translateY(0px); }
+      45%, 55% { transform: translateY(42px); }
+    }
+    @keyframes demoArmLeft {
+      0%, 100% { transform: rotate(0deg); }
+      45%, 55% { transform: rotate(78deg); }
+    }
+    @keyframes demoArmRight {
+      0%, 100% { transform: rotate(0deg); }
+      45%, 55% { transform: rotate(-78deg); }
+    }
+    @keyframes demoYLeft {
+      0%, 100% { transform: rotate(0deg); }
+      45%, 55% { transform: rotate(125deg); }
+    }
+    @keyframes demoYRight {
+      0%, 100% { transform: rotate(0deg); }
+      45%, 55% { transform: rotate(-125deg); }
+    }
+    @keyframes demoExtRot {
+      0%, 100% { transform: rotate(25deg); }
+      45%, 55% { transform: rotate(-68deg); }
+    }
+    @keyframes demoSquatDown {
+      0%, 100% { transform: translateY(0px); }
+      45%, 55% { transform: translateY(34px); }
+    }
+    @keyframes demoHinge {
+      0%, 100% { transform: rotate(0deg); }
+      45%, 55% { transform: rotate(56deg); }
+    }
+    @keyframes demoLegExt {
+      0%, 100% { transform: rotate(0deg); }
+      45%, 60% { transform: rotate(-76deg); }
+    }
+    @keyframes demoLegCurl {
+      0%, 100% { transform: rotate(-68deg); }
+      45%, 55% { transform: rotate(14deg); }
+    }
+    @keyframes demoHipLeft {
+      0%, 100% { transform: rotate(0deg); }
+      45%, 55% { transform: rotate(-28deg); }
+    }
+    @keyframes demoHipRight {
+      0%, 100% { transform: rotate(0deg); }
+      45%, 55% { transform: rotate(28deg); }
+    }
+    @keyframes demoLegRaise {
+      0%, 100% { transform: rotate(0deg); }
+      45%, 55% { transform: rotate(-88deg); }
+    }
+    @keyframes demoBicepCurl {
+      0%, 100% { transform: rotate(0deg); }
+      45%, 55% { transform: rotate(-108deg); }
+    }
+    @keyframes demoTricepsOH {
+      0%, 100% { transform: rotate(-95deg); }
+      45%, 55% { transform: rotate(0deg); }
+    }
+    @keyframes demoNeckFlex {
+      0%, 100% { transform: rotate(0deg); }
+      45%, 55% { transform: rotate(-26deg); }
+    }
+    @keyframes demoNeckExt {
+      0%, 100% { transform: rotate(16deg); }
+      45%, 55% { transform: rotate(-24deg); }
+    }
+    @keyframes demoCalfRaise {
+      0%, 100% { transform: translateY(0px); }
+      45%, 55% { transform: translateY(-18px); }
+    }
+    @keyframes demoRollout {
+      0%, 100% { transform: translateX(0px); }
+      45%, 55% { transform: translateX(48px); }
+    }
+    @keyframes demoFlyLeft {
+      0%, 100% { transform: rotate(-35deg); }
+      45%, 55% { transform: rotate(35deg); }
+    }
+    @keyframes demoFlyRight {
+      0%, 100% { transform: rotate(35deg); }
+      45%, 55% { transform: rotate(-35deg); }
+    }
+
+    .anim-press-y { animation: demoPressY 2.8s ease-in-out infinite; }
+    .anim-incline-press { animation: demoInclinePress 2.8s ease-in-out infinite; }
+    .anim-row-pull { animation: demoRowPull 2.8s ease-in-out infinite; }
+    .anim-pull-down { animation: demoPullDown 2.8s ease-in-out infinite; }
+    .anim-arm-left { animation: demoArmLeft 2.8s ease-in-out infinite; }
+    .anim-arm-right { animation: demoArmRight 2.8s ease-in-out infinite; }
+    .anim-y-left { animation: demoYLeft 2.8s ease-in-out infinite; }
+    .anim-y-right { animation: demoYRight 2.8s ease-in-out infinite; }
+    .anim-ext-rot { animation: demoExtRot 2.8s ease-in-out infinite; }
+    .anim-squat { animation: demoSquatDown 3.0s ease-in-out infinite; }
+    .anim-hinge { animation: demoHinge 3.0s ease-in-out infinite; }
+    .anim-leg-ext { animation: demoLegExt 3.0s ease-in-out infinite; }
+    .anim-leg-curl { animation: demoLegCurl 2.8s ease-in-out infinite; }
+    .anim-hip-left { animation: demoHipLeft 2.8s ease-in-out infinite; }
+    .anim-hip-right { animation: demoHipRight 2.8s ease-in-out infinite; }
+    .anim-leg-raise { animation: demoLegRaise 2.8s ease-in-out infinite; }
+    .anim-bicep-curl { animation: demoBicepCurl 2.6s ease-in-out infinite; }
+    .anim-triceps-oh { animation: demoTricepsOH 2.6s ease-in-out infinite; }
+    .anim-neck-flex { animation: demoNeckFlex 2.6s ease-in-out infinite; }
+    .anim-neck-ext { animation: demoNeckExt 2.6s ease-in-out infinite; }
+    .anim-calf-raise { animation: demoCalfRaise 2.4s ease-in-out infinite; }
+    .anim-rollout { animation: demoRollout 3.0s ease-in-out infinite; }
+    .anim-fly-left { animation: demoFlyLeft 2.8s ease-in-out infinite; }
+    .anim-fly-right { animation: demoFlyRight 2.8s ease-in-out infinite; }
   </style>
 </head>
 <body class="bg-warmbg text-slate-800 dark:bg-slatebg dark:text-slate-100 min-h-screen transition-colors duration-200 selection:bg-teal-500/30">
 
   <!-- ==================== STICKY TOP HEADER ==================== -->
   <header class="sticky top-0 z-30 safe-top bg-warmbg/95 dark:bg-slatebg/95 backdrop-blur-md border-b border-warmborder dark:border-slateborder">
+    <div class="max-w-2xl mx-auto px-4 pt-3 pb-3">
+      <!-- Top Row: Brand & Utility Controls -->
+      <div class="flex items-center justify-between gap-2 mb-3">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-xl bg-teal-600 dark:bg-teal-500 flex items-center justify-center text-white dark:text-slate-950 shadow-sm">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+            </svg>
           </div>
           <span class="font-bold text-base tracking-tight">CalmTrack</span>
         </div>
@@ -276,7 +411,7 @@
   </div>
 
   <!-- Generic Confirmation Modal (Finish / Reset / Clear History) -->
-  <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+  <div id="confirm-modal" onclick="if(event.target===this) closeConfirmModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
     <div class="w-full max-w-sm rounded-3xl bg-warmcard dark:bg-slatecard border border-warmborder dark:border-slateborder p-6 shadow-xl">
       <h2 id="confirm-title" class="text-lg font-bold mb-2">Confirm</h2>
       <p id="confirm-message" class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed"></p>
@@ -294,7 +429,7 @@
   </div>
 
   <!-- Add Custom Exercise Modal -->
-  <div id="add-exercise-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/60 backdrop-blur-sm">
+  <div id="add-exercise-modal" onclick="if(event.target===this) closeAddExerciseModal()" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/60 backdrop-blur-sm">
     <div class="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-warmcard dark:bg-slatecard border border-warmborder dark:border-slateborder p-5 sm:p-6 shadow-2xl">
       <div class="flex items-center justify-between mb-4">
         <div>
@@ -378,7 +513,7 @@
   </div>
 
   <!-- Workout History Modal -->
-  <div id="history-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/60 backdrop-blur-sm">
+  <div id="history-modal" onclick="if(event.target===this) closeHistoryModal()" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/60 backdrop-blur-sm">
     <div class="w-full max-w-xl max-h-[88vh] flex flex-col rounded-t-3xl sm:rounded-3xl bg-warmbg dark:bg-slatebg border border-warmborder dark:border-slateborder shadow-2xl overflow-hidden">
       <div class="px-5 py-4 bg-warmcard dark:bg-slatecard border-b border-warmborder dark:border-slateborder flex items-center justify-between">
         <div>
@@ -438,6 +573,56 @@
         </button>
         <button onclick="closeHistoryModal()" class="h-11 px-5 rounded-xl bg-slate-800 dark:bg-slatecard2 text-white font-semibold text-sm active:scale-95 transition-all">
           Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Exercise Form Demo Modal (Animated Vector + 1-Tap Video) -->
+  <div id="demo-modal" onclick="if(event.target===this) closeDemoModal()" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/60 backdrop-blur-sm">
+    <div class="w-full max-w-md rounded-t-3xl sm:rounded-3xl bg-warmcard dark:bg-slatecard border border-warmborder dark:border-slateborder p-5 sm:p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-3 mb-3.5">
+        <div class="min-w-0">
+          <span id="demo-badge" class="inline-block px-2 py-0.5 rounded-md text-[11px] font-bold uppercase tracking-wider bg-teal-500/15 text-teal-700 dark:text-teal-300 mb-1">
+            Form Demo
+          </span>
+          <h2 id="demo-title" class="text-base font-bold text-slate-900 dark:text-white leading-snug">Exercise Name</h2>
+        </div>
+        <button onclick="closeDemoModal()" class="shrink-0 w-10 h-10 rounded-xl bg-slate-100 dark:bg-slatecard2 flex items-center justify-center text-slate-600 dark:text-slate-300 active:scale-95" aria-label="Close Demo">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Animated Vector Stage -->
+      <div id="demo-stage-wrap" class="relative rounded-2xl bg-slate-100/90 dark:bg-slatebg border border-warmborder dark:border-slateborder overflow-hidden mb-3.5">
+        <div id="demo-svg-container" class="w-full h-48 flex items-center justify-center text-slate-700 dark:text-slate-200">
+          <!-- Animated SVG injected by JS -->
+        </div>
+        <button id="btn-demo-pause" onclick="toggleDemoPause()"
+          class="absolute bottom-2.5 right-2.5 h-8 px-2.5 rounded-lg bg-warmcard/90 dark:bg-slatecard/90 border border-warmborder dark:border-slateborder text-[11px] font-semibold text-slate-700 dark:text-slate-200 active:scale-95 transition-all">
+          Pause
+        </button>
+      </div>
+
+      <!-- Key Form Cues -->
+      <div id="demo-cues" class="space-y-1.5 mb-4 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- 1-Tap Video & Close Actions -->
+      <div class="flex gap-2.5">
+        <button onclick="openYouTubeDemo()"
+          class="flex-1 h-12 px-4 rounded-xl bg-teal-600 hover:bg-teal-700 dark:bg-teal-500 dark:hover:bg-teal-400 text-white dark:text-slate-950 font-bold text-sm flex items-center justify-center gap-2 active:scale-95 transition-all">
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M8 5.14v14l11-7-11-7z" />
+          </svg>
+          Watch Form Clip
+        </button>
+        <button onclick="closeDemoModal()"
+          class="h-12 px-5 rounded-xl bg-slate-100 dark:bg-slatecard2 text-slate-700 dark:text-slate-200 font-semibold text-sm active:scale-95 transition-all">
+          Done
         </button>
       </div>
     </div>
@@ -919,7 +1104,7 @@
       focusMode: false,
       focusIndex: 0,
       autoStartRest: true,
-      days: {},       // { [dayNum]: { warmupDone: bool, exercises: { [exId]: { skipped, note, noteOpen, expanded, sets: [{weight, reps, done}] } } } }
+      days: {},       // { [dayNum]: { warmupDone, warmupSkipped, customExercises, exercises: { [exId]: { skipped, note, noteOpen, expanded, sets: [{weight, reps, done}] } } } }
       lastUsed: {},   // { [exId]: { weight, reps } }
       history: []     // [{ id, date, day, title, exercises: [...] }]
     };
@@ -984,6 +1169,9 @@
         if (!Array.isArray(state.days[plan.day].customExercises)) {
           state.days[plan.day].customExercises = [];
         }
+        if (!state.days[plan.day].exercises) {
+          state.days[plan.day].exercises = {};
+        }
         getExercisesForDay(plan.day).forEach(ex => {
           if (!state.days[plan.day].exercises[ex.id]) {
             state.days[plan.day].exercises[ex.id] = {
@@ -1017,7 +1205,6 @@
         if (audioCtx.state === 'suspended') audioCtx.resume();
 
         const now = audioCtx.currentTime;
-        // Two soft harmonic sine notes (C5 -> E5) with gentle fade
         const notes = [523.25, 659.25];
         notes.forEach((freq, idx) => {
           const osc = audioCtx.createOscillator();
@@ -1071,6 +1258,33 @@
         .replace(/"/g, '&quot;');
     }
 
+    function copyTextToClipboard(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(successMsg);
+        }).catch(() => fallbackCopyText(text, successMsg));
+      } else {
+        fallbackCopyText(text, successMsg);
+      }
+    }
+
+    function fallbackCopyText(text, successMsg) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(successMsg);
+      } catch (e) {
+        showToast('Could not copy automatically');
+      }
+    }
+
     // =========================================================================
     // 5. THEME, SOUND & FOCUS MODE CONTROLS
     // =========================================================================
@@ -1114,7 +1328,6 @@
 
     function toggleFocusMode() {
       state.focusMode = !state.focusMode;
-      // Jump to first incomplete item when entering focus mode
       if (state.focusMode) {
         const items = getFocusItems();
         const firstIncomplete = items.findIndex(item => !item.completed);
@@ -1178,7 +1391,7 @@
 
       getExercisesForDay(state.currentDay).forEach(ex => {
         const exState = dayData.exercises[ex.id];
-        if (exState.skipped) return; // Zero-guilt: skipped exercises don't block 100%
+        if (exState.skipped) return;
         totalSets += exState.sets.length;
         completedSets += exState.sets.filter(s => s.done).length;
       });
@@ -1267,7 +1480,6 @@
       const pct = restTimer.duration > 0 ? (restTimer.remaining / restTimer.duration) * 100 : 0;
       document.getElementById('rest-progress-bar').style.width = `${Math.max(0, Math.min(100, pct))}%`;
 
-      // Auto-start button styling
       const autoBtn = document.getElementById('btn-autostart');
       const autoDot = document.getElementById('autostart-dot');
       if (state.autoStartRest) {
@@ -1352,10 +1564,8 @@
       setObj.done = !setObj.done;
 
       if (setObj.done) {
-        // Save as last used immediately
         state.lastUsed[exId] = { weight: setObj.weight, reps: setObj.reps };
 
-        // Update rest timer to this exercise's smart default
         restTimer.duration = exPlan.restSec;
         restTimer.remaining = exPlan.restSec;
         if (state.autoStartRest) {
@@ -1364,7 +1574,6 @@
           updateRestTimerUI();
         }
 
-        // Auto-collapse in All Exercises view when all sets are completed
         const allDone = exState.sets.length > 0 && exState.sets.every(s => s.done);
         if (allDone && !state.focusMode) {
           exState.expanded = false;
@@ -1530,7 +1739,6 @@
         sets: buildDefaultSets(newEx)
       };
 
-      // If in Focus Mode, jump straight to the newly added exercise
       if (state.focusMode) {
         const items = getFocusItems();
         state.focusIndex = Math.max(0, items.length - 1);
@@ -1572,14 +1780,13 @@
       const plan = WORKOUT_PLAN.find(p => p.day === state.currentDay);
       document.getElementById('day-title').textContent = plan.title;
 
-      // Focus Mode Button state
       const focusBtn = document.getElementById('btn-focus-mode');
       const focusNav = document.getElementById('focus-nav');
       if (state.focusMode) {
         focusBtn.className = 'h-11 px-3 rounded-xl text-xs font-semibold flex items-center gap-1.5 border transition-all active:scale-95 bg-teal-600 dark:bg-teal-500 border-transparent text-white dark:text-slate-950';
         focusNav.classList.remove('hidden');
         const items = getFocusItems();
-        if (state.focusIndex >= items.length) state.focusIndex = items.length - 1;
+        if (state.focusIndex >= items.length) state.focusIndex = Math.max(0, items.length - 1);
         document.getElementById('focus-counter').textContent = `Step ${state.focusIndex + 1} of ${items.length}`;
         document.getElementById('btn-focus-prev').disabled = state.focusIndex === 0;
         document.getElementById('btn-focus-next').disabled = state.focusIndex === items.length - 1;
@@ -1588,7 +1795,6 @@
         focusNav.classList.add('hidden');
       }
 
-      // 5-Day Selector Tabs
       const tabsEl = document.getElementById('day-tabs');
       tabsEl.innerHTML = WORKOUT_PLAN.map(p => {
         const isActive = p.day === state.currentDay;
@@ -1614,7 +1820,6 @@
         return;
       }
 
-      // In Focus Mode, only show warm-up if focusIndex === 0
       if (state.focusMode && state.focusIndex !== 0) {
         container.innerHTML = '';
         return;
@@ -1710,7 +1915,6 @@
         const allDone = !exState.skipped && totalCount > 0 && doneCount === totalCount;
         const isCollapsed = !state.focusMode && !exState.expanded;
 
-        // Compact collapsed bar for completed or skipped exercises
         if (isCollapsed) {
           return `
             <div onclick="toggleExpandExercise('${ex.id}')"
@@ -1739,7 +1943,6 @@
           `;
         }
 
-        // Full expanded exercise card
         return `
           <div class="rounded-2xl p-4 sm:p-5 bg-warmcard dark:bg-slatecard border transition-all ${allDone
             ? 'border-teal-500/40 dark:border-teal-400/40'
@@ -1835,7 +2038,7 @@
             </div>
             `}
 
-            <!-- Card Footer Controls: + Add Set, - Remove Set, Note, Skip Today -->
+            <!-- Card Footer Controls -->
             <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-warmborder/70 dark:border-slateborder/70">
               <div class="flex items-center gap-1.5">
                 ${!exState.skipped ? `
@@ -1853,6 +2056,12 @@
                     ? 'bg-amber-500/15 text-amber-700 dark:text-amber-300'
                     : 'bg-slate-100 dark:bg-slatecard2 text-slate-600 dark:text-slate-300'}">
                   ${exState.note ? 'Note •' : 'Note'}
+                </button>
+                <button onclick="openDemoModal('${ex.id}')"
+                  class="h-10 px-3 rounded-xl bg-teal-500/10 text-teal-700 dark:text-teal-300 text-xs font-semibold flex items-center gap-1 active:scale-95 transition-all"
+                  title="View animated form demo &amp; video">
+                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5.14v14l11-7-11-7z" /></svg>
+                  Demo
                 </button>
               </div>
 
@@ -1886,16 +2095,23 @@
     }
 
     // =========================================================================
-    // 11. FINISH WORKOUT, RESET DAY & HISTORY MODAL
+    // 11. CONFIRMATION MODALS, FINISH/RESET, HISTORY, SHEETS EXPORT & PWA
     // =========================================================================
-    function openConfirmModal(title, message, btnText, onConfirm) {
+    let confirmCallback = null;
+
+    function openConfirmModal(title, message, btnText, isDanger, onConfirm) {
       document.getElementById('confirm-title').textContent = title;
       document.getElementById('confirm-message').textContent = message;
       const btn = document.getElementById('confirm-action-btn');
       btn.textContent = btnText;
+      btn.className = isDanger
+        ? 'flex-1 h-12 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm active:scale-95 transition-all'
+        : 'flex-1 h-12 rounded-xl bg-teal-600 dark:bg-teal-500 text-white dark:text-slate-950 font-bold text-sm active:scale-95 transition-all';
+      confirmCallback = onConfirm;
       btn.onclick = () => {
+        const cb = confirmCallback;
         closeConfirmModal();
-        onConfirm();
+        if (cb) cb();
       };
       const modal = document.getElementById('confirm-modal');
       modal.classList.remove('hidden');
@@ -1906,92 +2122,111 @@
       const modal = document.getElementById('confirm-modal');
       modal.classList.add('hidden');
       modal.classList.remove('flex');
+      confirmCallback = null;
+    }
+
+    function resetCurrentDayProgress() {
+      const dayData = state.days[state.currentDay];
+      dayData.warmupDone = false;
+      dayData.warmupSkipped = false;
+
+      // Remove one-off extra exercises not marked as permanent
+      const toRemove = dayData.customExercises.filter(e => !e.keepInRoutine).map(e => e.id);
+      dayData.customExercises = dayData.customExercises.filter(e => e.keepInRoutine);
+      toRemove.forEach(id => delete dayData.exercises[id]);
+
+      getExercisesForDay(state.currentDay).forEach(ex => {
+        const exState = dayData.exercises[ex.id];
+        if (!exState) return;
+        exState.skipped = false;
+        exState.expanded = true;
+        exState.note = '';
+        exState.noteOpen = false;
+        exState.sets = buildDefaultSets(ex);
+      });
+
+      state.focusIndex = 0;
+      resetWarmupTimer(true);
+      pauseRestTimer();
     }
 
     function openFinishModal() {
       const plan = WORKOUT_PLAN.find(p => p.day === state.currentDay);
-      openConfirmModal(
-        'Finish & Save Workout?',
-        `This will log your completed sets for ${plan.shortTitle} to your history, remember your weights for next time, and reset today's checkmarks.`,
-        'Save Workout',
-        finishAndSaveWorkout
-      );
-    }
-
-    function finishAndSaveWorkout() {
-      const plan = WORKOUT_PLAN.find(p => p.day === state.currentDay);
       const dayData = state.days[state.currentDay];
+      const allEx = getExercisesForDay(state.currentDay);
 
-      const loggedExercises = [];
-      getExercisesForDay(state.currentDay).forEach(ex => {
+      let completedSets = 0;
+      allEx.forEach(ex => {
         const exState = dayData.exercises[ex.id];
-        if (exState.skipped) return;
-        const completedSets = exState.sets.filter(s => s.done);
-        if (completedSets.length > 0) {
-          // Update lastUsed with the final completed set
-          const lastSet = completedSets[completedSets.length - 1];
-          state.lastUsed[ex.id] = { weight: lastSet.weight, reps: lastSet.reps };
-          loggedExercises.push({
-            name: ex.name,
-            note: exState.note,
-            sets: completedSets.map(s => ({ weight: s.weight, reps: s.reps }))
-          });
+        if (exState && !exState.skipped) {
+          completedSets += exState.sets.filter(s => s.done).length;
         }
       });
 
-      if (loggedExercises.length === 0) {
+      if (completedSets === 0) {
         showToast('Check off at least 1 set before saving');
         return;
       }
 
-      state.history.unshift({
-        id: Date.now().toString(),
-        date: new Date().toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }),
-        day: plan.day,
-        title: plan.title,
-        exercises: loggedExercises
-      });
-
-      resetCurrentDayState();
-      saveState();
-      renderAll();
-      showToast('Workout saved to history!');
-    }
-
-    function openResetModal() {
       openConfirmModal(
-        'Reset Today’s Checkmarks?',
-        'This will uncheck all sets and unskip exercises for the current day. Your saved weights and history will stay safe.',
-        'Reset Day',
+        'Finish & Save Workout?',
+        `Log ${completedSets} completed set${completedSets === 1 ? '' : 's'} for ${plan.shortTitle} to your history and reset checkmarks for next time? Your weights will be remembered.`,
+        'Save Workout',
+        false,
         () => {
-          resetCurrentDayState();
+          const loggedExercises = [];
+          allEx.forEach(ex => {
+            const exState = dayData.exercises[ex.id];
+            if (!exState || exState.skipped) return;
+            const doneSets = exState.sets
+              .filter(s => s.done)
+              .map(s => ({ weight: Number(s.weight) || 0, reps: Number(s.reps) || 0 }));
+            if (doneSets.length > 0) {
+              const lastSet = doneSets[doneSets.length - 1];
+              state.lastUsed[ex.id] = { weight: lastSet.weight, reps: lastSet.reps };
+              loggedExercises.push({
+                id: ex.id,
+                name: ex.name,
+                sets: doneSets,
+                note: (exState.note || '').trim()
+              });
+            }
+          });
+
+          state.history.unshift({
+            id: `hist_${Date.now()}`,
+            date: new Date().toISOString(),
+            day: plan.day,
+            title: plan.title,
+            exercises: loggedExercises
+          });
+
+          resetCurrentDayProgress();
           saveState();
           renderAll();
-          showToast('Day reset');
+          showToast('Workout saved to History!');
         }
       );
     }
 
-    function resetCurrentDayState() {
-      const existingCustom = (state.days[state.currentDay] && Array.isArray(state.days[state.currentDay].customExercises))
-        ? state.days[state.currentDay].customExercises.filter(e => e.keepInRoutine)
-        : [];
-      state.days[state.currentDay] = { warmupDone: false, warmupSkipped: false, customExercises: existingCustom, exercises: {} };
-      getExercisesForDay(state.currentDay).forEach(ex => {
-        state.days[state.currentDay].exercises[ex.id] = {
-          skipped: false,
-          note: '',
-          noteOpen: false,
-          expanded: true,
-          sets: buildDefaultSets(ex)
-        };
-      });
-      state.focusIndex = 0;
-      resetWarmupTimer(true);
+    function openResetModal() {
+      const plan = WORKOUT_PLAN.find(p => p.day === state.currentDay);
+      openConfirmModal(
+        `Reset ${plan.shortTitle}?`,
+        'This will clear all checkmarks, skipped items, and temporary extra exercises for today without saving to history.',
+        'Reset Day',
+        true,
+        () => {
+          resetCurrentDayProgress();
+          saveState();
+          renderAll();
+          showToast(`${plan.shortTitle} reset`);
+        }
+      );
     }
 
     function openHistoryModal() {
-      renderHistoryList();
+      renderHistory();
       const modal = document.getElementById('history-modal');
       modal.classList.remove('hidden');
       modal.classList.add('flex');
@@ -2003,207 +2238,214 @@
       modal.classList.remove('flex');
     }
 
-    function renderHistoryList() {
+    function formatHistoryDate(iso) {
+      try {
+        const d = new Date(iso);
+        return d.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }) +
+          ' • ' + d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' });
+      } catch (e) {
+        return iso;
+      }
+    }
+
+    function renderHistory() {
       const listEl = document.getElementById('history-list');
-      if (!state.history.length) {
+      if (!state.history || state.history.length === 0) {
         listEl.innerHTML = `
-          <div class="py-12 text-center text-sm text-slate-500 dark:text-slate-400">
-            No completed workouts logged yet.<br/>Tap "Finish & Save Workout" when you're done!
+          <div class="py-12 text-center">
+            <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-slate-200/70 dark:bg-slatecard2 flex items-center justify-center text-slate-400">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <p class="text-sm font-semibold text-slate-600 dark:text-slate-300">No workouts saved yet</p>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Tap "Finish &amp; Save Workout" at the bottom when done.</p>
           </div>
         `;
         return;
       }
 
-      listEl.innerHTML = state.history.map(entry => `
-        <div class="rounded-2xl p-4 bg-warmcard dark:bg-slatecard border border-warmborder dark:border-slateborder">
-          <div class="flex items-start justify-between gap-2 mb-2.5">
-            <div>
-              <div class="text-xs font-semibold text-teal-600 dark:text-teal-400">${escapeHtml(entry.date)}</div>
-              <div class="text-sm font-bold text-slate-900 dark:text-white">${escapeHtml(entry.title)}</div>
-            </div>
-            <div class="flex items-center gap-1.5 shrink-0">
-              <button onclick="copyHistoryEntry('${entry.id}')"
-                class="h-9 px-3 rounded-xl bg-slate-100 dark:bg-slatecard2 text-xs font-semibold text-slate-700 dark:text-slate-200 active:scale-95">
-                Copy
-              </button>
-              <button onclick="deleteHistoryEntry('${entry.id}')"
-                class="h-9 px-2.5 rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400 text-xs font-semibold active:scale-95"
-                title="Delete entry">
-                Delete
-              </button>
-            </div>
-          </div>
-          <div class="space-y-2 text-xs text-slate-600 dark:text-slate-300">
-            ${entry.exercises.map(ex => `
-              <div class="pl-2.5 border-l-2 border-teal-500/40">
-                <div class="font-semibold text-slate-800 dark:text-slate-100">${escapeHtml(ex.name)}</div>
-                <div class="text-slate-500 dark:text-slate-400">
-                  ${ex.sets.map((s, i) => `S${i + 1}: ${s.weight}kg × ${s.reps}`).join(' · ')}
+      listEl.innerHTML = state.history.map(entry => {
+        const totalSets = entry.exercises.reduce((acc, ex) => acc + ex.sets.length, 0);
+        return `
+          <div class="rounded-2xl p-4 bg-warmcard dark:bg-slatecard border border-warmborder dark:border-slateborder">
+            <div class="flex items-start justify-between gap-2 mb-2.5">
+              <div class="min-w-0">
+                <div class="text-[11px] font-semibold text-teal-600 dark:text-teal-400 uppercase tracking-wider">
+                  ${escapeHtml(formatHistoryDate(entry.date))}
                 </div>
-                ${ex.note ? `<div class="italic text-amber-600 dark:text-amber-400 mt-0.5">“${escapeHtml(ex.note)}”</div>` : ''}
+                <h3 class="text-sm font-bold text-slate-900 dark:text-white leading-snug mt-0.5">
+                  ${escapeHtml(entry.title)}
+                </h3>
+                <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                  ${entry.exercises.length} exercise${entry.exercises.length === 1 ? '' : 's'} • ${totalSets} sets
+                </div>
               </div>
-            `).join('')}
+              <div class="flex items-center gap-1.5 shrink-0">
+                <button onclick="copyHistoryEntry('${entry.id}')"
+                  class="h-9 px-2.5 rounded-xl bg-slate-100 dark:bg-slatecard2 text-slate-700 dark:text-slate-200 text-xs font-semibold active:scale-95 transition-all">
+                  Copy
+                </button>
+                <button onclick="deleteHistoryEntry('${entry.id}')"
+                  class="h-9 px-2.5 rounded-xl text-rose-600 dark:text-rose-400 hover:bg-rose-500/10 text-xs font-semibold active:scale-95 transition-all">
+                  Delete
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-2 pt-2 border-t border-warmborder/70 dark:border-slateborder/70">
+              ${entry.exercises.map(ex => `
+                <div class="text-xs">
+                  <div class="font-semibold text-slate-800 dark:text-slate-100">${escapeHtml(ex.name)}</div>
+                  <div class="text-slate-500 dark:text-slate-400 mt-0.5">
+                    ${ex.sets.map((s, i) => `Set ${i + 1}: ${s.weight}kg × ${s.reps}`).join(' · ')}
+                  </div>
+                  ${ex.note ? `<div class="text-amber-700 dark:text-amber-300 italic mt-0.5">Note: ${escapeHtml(ex.note)}</div>` : ''}
+                </div>
+              `).join('')}
+            </div>
           </div>
-        </div>
-      `).join('');
+        `;
+      }).join('');
     }
 
     function copyHistoryEntry(entryId) {
       const entry = state.history.find(h => h.id === entryId);
       if (!entry) return;
-      const lines = [`${entry.title} (${entry.date})`, ''];
-      entry.exercises.forEach(ex => {
-        const setsStr = ex.sets.map(s => `${s.weight}kg×${s.reps}`).join(', ');
-        lines.push(`• ${ex.name}: ${setsStr}`);
-        if (ex.note) lines.push(`  Note: ${ex.note}`);
-      });
-      const text = lines.join('\n');
-
-      // Use execCommand fallback for maximum iframe/mobile compatibility
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
-      try {
-        document.execCommand('copy');
-        showToast('Workout summary copied!');
-      } catch (e) {
-        showToast('Could not copy text');
-      }
-      document.body.removeChild(ta);
+      const lines = [
+        `${entry.title} (${formatHistoryDate(entry.date)})`,
+        ...entry.exercises.map(ex => {
+          const setsStr = ex.sets.map(s => `${s.weight}kg x ${s.reps}`).join(', ');
+          return `- ${ex.name}: ${setsStr}${ex.note ? ` [${ex.note}]` : ''}`;
+        })
+      ];
+      copyTextToClipboard(lines.join('\n'), 'Workout summary copied!');
     }
 
     function deleteHistoryEntry(entryId) {
-      state.history = state.history.filter(h => h.id !== entryId);
-      saveState();
-      renderHistoryList();
-      showToast('History entry deleted');
-    }
-
-    function confirmClearHistory() {
-      if (!state.history.length) return;
       openConfirmModal(
-        'Clear All History?',
-        'This will permanently remove all logged past workouts from this device.',
-        'Clear History',
+        'Delete Workout Entry?',
+        'This will permanently remove this logged session from your history.',
+        'Delete',
+        true,
         () => {
-          state.history = [];
+          state.history = state.history.filter(h => h.id !== entryId);
           saveState();
-          renderHistoryList();
-          showToast('History cleared');
+          renderHistory();
+          showToast('Entry deleted');
         }
       );
     }
 
-    // =========================================================================
-    // 11B. SPREADSHEET EXPORT (CSV & TSV), JSON BACKUP & PWA INSTALL
-    // =========================================================================
-    function buildHistoryRows() {
-      const headers = ['Date', 'Day', 'Workout', 'Exercise', 'Set', 'Weight (kg)', 'Reps', 'Volume (kg)', 'Note'];
-      const rows = [headers];
+    function confirmClearHistory() {
+      if (!state.history || state.history.length === 0) {
+        showToast('History is already empty');
+        return;
+      }
+      openConfirmModal(
+        'Clear All History?',
+        'This will permanently erase all saved workout logs on this device. Consider exporting a CSV or backup first.',
+        'Clear All',
+        true,
+        () => {
+          state.history = [];
+          saveState();
+          renderHistory();
+          showToast('All history cleared');
+        }
+      );
+    }
 
+    function buildHistoryRows() {
+      const header = ['Date', 'Day', 'Workout', 'Exercise', 'Set', 'Weight (kg)', 'Reps', 'Volume (kg)', 'Note'];
+      const rows = [header];
       state.history.forEach(entry => {
+        const d = new Date(entry.date);
+        const dateStr = isNaN(d.getTime()) ? entry.date : d.toISOString().slice(0, 10);
         entry.exercises.forEach(ex => {
           ex.sets.forEach((s, idx) => {
-            const weight = Number(s.weight) || 0;
-            const reps = Number(s.reps) || 0;
-            const volume = Math.round(weight * reps * 10) / 10;
+            const w = Number(s.weight) || 0;
+            const r = Number(s.reps) || 0;
             rows.push([
-              entry.date,
+              dateStr,
               `Day ${entry.day}`,
               entry.title,
               ex.name,
               idx + 1,
-              weight,
-              reps,
-              volume,
-              idx === 0 && ex.note ? ex.note : ''
+              w,
+              r,
+              Math.round(w * r * 100) / 100,
+              ex.note || ''
             ]);
           });
         });
       });
-
       return rows;
     }
 
-    function escapeCSVCell(val) {
-      const str = String(val ?? '');
-      if (/[",\n\r]/.test(str)) {
-        return `"${str.replace(/"/g, '""')}"`;
-      }
-      return str;
-    }
-
-    function downloadFile(content, filename, mimeType) {
-      const blob = new Blob([content], { type: mimeType });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = filename;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      setTimeout(() => URL.revokeObjectURL(url), 1000);
-    }
-
     function exportHistoryCSV() {
-      if (!state.history.length) {
+      if (!state.history || state.history.length === 0) {
         showToast('No saved workouts to export yet');
         return;
       }
       const rows = buildHistoryRows();
-      const csv = rows.map(row => row.map(escapeCSVCell).join(',')).join('\r\n');
-      const stamp = new Date().toISOString().slice(0, 10);
-      downloadFile(csv, `CalmTrack_Workouts_${stamp}.csv`, 'text/csv;charset=utf-8;');
-      showToast('CSV downloaded — open in Sheets or Excel!');
+      const csv = rows.map(row =>
+        row.map(cell => `"${String(cell).replace(/"/g, '""')}"`).join(',')
+      ).join('\n');
+
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `calmtrack_workouts_${new Date().toISOString().slice(0, 10)}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('CSV downloaded for Sheets!');
     }
 
     function copyHistoryForSheets() {
-      if (!state.history.length) {
+      if (!state.history || state.history.length === 0) {
         showToast('No saved workouts to copy yet');
         return;
       }
       const rows = buildHistoryRows();
-      const tsv = rows
-        .map(row => row.map(cell => String(cell ?? '').replace(/[\t\r\n]+/g, ' ')).join('\t'))
-        .join('\n');
-
-      const ta = document.createElement('textarea');
-      ta.value = tsv;
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
-      try {
-        document.execCommand('copy');
-        showToast('Copied! Open Google Sheets & tap Paste');
-      } catch (e) {
-        showToast('Could not copy table');
-      }
-      document.body.removeChild(ta);
+      const tsv = rows.map(row =>
+        row.map(cell => String(cell).replace(/\t|\n|\r/g, ' ')).join('\t')
+      ).join('\n');
+      copyTextToClipboard(tsv, 'Copied! Paste directly into Google Sheets');
     }
 
     function exportBackupJSON() {
-      const stamp = new Date().toISOString().slice(0, 10);
-      downloadFile(JSON.stringify(state, null, 2), `CalmTrack_Backup_${stamp}.json`, 'application/json');
-      showToast('Full backup downloaded!');
+      const dataStr = JSON.stringify(state, null, 2);
+      const blob = new Blob([dataStr], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `calmtrack_backup_${new Date().toISOString().slice(0, 10)}.json`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Backup file downloaded');
     }
 
     function triggerImportBackup() {
       const input = document.getElementById('import-backup-input');
-      input.value = '';
-      input.click();
+      if (input) {
+        input.value = '';
+        input.click();
+      }
     }
 
     function handleImportBackup(event) {
       const file = event.target.files && event.target.files[0];
       if (!file) return;
       const reader = new FileReader();
-      reader.onload = () => {
+      reader.onload = (e) => {
         try {
-          const parsed = JSON.parse(reader.result);
+          const parsed = JSON.parse(e.target.result);
           if (!parsed || typeof parsed !== 'object' || !parsed.days) {
             showToast('Invalid backup file');
             return;
@@ -2212,41 +2454,17 @@
           ensureAllDaysInitialized();
           saveState();
           renderAll();
-          renderHistoryList();
+          renderHistory();
           showToast('Backup restored!');
-        } catch (e) {
+        } catch (err) {
           showToast('Could not read backup file');
         }
       };
       reader.readAsText(file);
     }
 
-    // Dynamic Web App Manifest & Install Prompt Handler
+    // PWA Manifest & Install Prompt
     let deferredInstallPrompt = null;
-
-    function initAppManifest() {
-      try {
-        const iconSvg = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230b1120'/%3E%3Ccircle cx='256' cy='256' r='160' fill='none' stroke='%2314b8a6' stroke-width='36'/%3E%3Cpath d='M186 262l48 48 96-104' fill='none' stroke='%2314b8a6' stroke-width='38' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E";
-        const manifest = {
-          name: 'CalmTrack Workout Tracker',
-          short_name: 'CalmTrack',
-          start_url: '.',
-          display: 'standalone',
-          background_color: '#0b1120',
-          theme_color: '#0b1120',
-          icons: [
-            { src: iconSvg, sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }
-          ]
-        };
-        const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
-        const link = document.createElement('link');
-        link.rel = 'manifest';
-        link.href = URL.createObjectURL(blob);
-        document.head.appendChild(link);
-      } catch (e) {
-        // Ignore if environment restricts blob manifests
-      }
-    }
 
     window.addEventListener('beforeinstallprompt', (e) => {
       e.preventDefault();
@@ -2260,13 +2478,576 @@
           deferredInstallPrompt = null;
         });
       } else {
-        openConfirmModal(
-          'Install as a Phone App',
-          'To open CalmTrack full-screen like a real app:\n\n• iPhone (Safari): Tap the Share icon → "Add to Home Screen".\n• Android (Chrome): Tap the 3 dots (⋮) → "Add to Home screen" or "Install app".',
-          'Got It',
-          () => {}
-        );
+        showToast('Tap browser menu (⋮) → "Add to Home screen"');
       }
+    }
+
+    function initAppManifest() {
+      try {
+        const iconSvg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='112' fill='#0b1120'/><circle cx='256' cy='256' r='160' fill='none' stroke='#14b8a6' stroke-width='36'/><path d='M186 262l48 48 96-104' fill='none' stroke='#14b8a6' stroke-width='38' stroke-linecap='round' stroke-linejoin='round'/></svg>`;
+        const iconUrl = 'data:image/svg+xml,' + encodeURIComponent(iconSvg);
+        const manifest = {
+          name: 'CalmTrack — 5-Day Workout Tracker',
+          short_name: 'CalmTrack',
+          start_url: window.location.href,
+          display: 'standalone',
+          background_color: '#0b1120',
+          theme_color: '#0b1120',
+          icons: [
+            { src: iconUrl, sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }
+          ]
+        };
+        const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+        const link = document.createElement('link');
+        link.rel = 'manifest';
+        link.href = URL.createObjectURL(blob);
+        document.head.appendChild(link);
+      } catch (e) {
+        // Ignore if blob manifest is blocked
+      }
+    }
+
+    // =========================================================================
+    // 11C. BUILT-IN ANIMATED VECTOR DEMOS & 1-TAP VIDEO
+    // =========================================================================
+    let activeDemoExercise = null;
+    let demoPaused = false;
+
+    const EXERCISE_DEMO_MAP = {
+      d1_e1: 'press_flat',
+      d1_e2: 'row_horizontal',
+      d1_e3: 'press_incline',
+      d1_e4: 'lateral_raise',
+      d1_e5: 'face_pull',
+      d1_e6: 'ext_rotation',
+      d1_e7: 'neck_curl',
+      d2_e1: 'squat',
+      d2_e2: 'leg_extension',
+      d2_e3: 'hip_adduction',
+      d2_e4: 'hip_abduction',
+      d2_e5: 'hanging_leg_raise',
+      d2_e6: 'calf_tib',
+      d3_e1: 'press_incline',
+      d3_e2: 'overhead_press',
+      d3_e3: 'chest_fly',
+      d3_e4: 'lateral_raise',
+      d3_e5: 'triceps_oh',
+      d3_e6: 'pallof_press',
+      d3_e7: 'neck_extension',
+      d4_e1: 'vertical_pull',
+      d4_e2: 'row_horizontal',
+      d4_e3: 'y_raise',
+      d4_e4: 'rear_delt_fly',
+      d4_e5: 'bicep_curl',
+      d4_e6: 'cable_crunch',
+      d5_e1: 'hinge_rdl',
+      d5_e2: 'split_squat',
+      d5_e3: 'leg_curl',
+      d5_e4: 'hip_abduction',
+      d5_e5: 'hip_ext_rot',
+      d5_e6: 'lateral_raise',
+      d5_e7: 'ab_rollout'
+    };
+
+    const DEMO_META = {
+      press_flat: {
+        badge: 'Horizontal Push',
+        cues: ['Pull shoulder blades down & back into the bench.', 'Lower under control (2–3s) to mid-chest, then press straight up.']
+      },
+      press_incline: {
+        badge: 'Incline Push',
+        cues: ['Keep elbows slightly tucked (~45°), not flared straight out.', 'Touch upper chest gently and drive smoothly upward.']
+      },
+      overhead_press: {
+        badge: 'Vertical Push',
+        cues: ['Keep elbows ~30° forward (scapular plane) to protect shoulders.', 'Brace ribs down and press directly overhead without arching back.']
+      },
+      row_horizontal: {
+        badge: 'Horizontal Pull',
+        cues: ['Lead with your elbows at ~45° and squeeze shoulder blades together.', 'Control the return without letting shoulders roll forward.']
+      },
+      vertical_pull: {
+        badge: 'Vertical Pull',
+        cues: ['Depress shoulder blades away from ears before bending elbows.', 'Pull elbows down toward your ribs with a brief pause at the bottom.']
+      },
+      lateral_raise: {
+        badge: 'Shoulder Abduction',
+        cues: ['Raise slightly forward (~20–30°) with soft elbows.', 'Lead with the back of your wrist/elbow to shoulder height, then lower slowly.']
+      },
+      face_pull: {
+        badge: 'External Rotation & Rear Delts',
+        cues: ['Pull rope toward your forehead while splitting the handles apart.', 'Rotate thumbs backward at the end so forearms finish upright.']
+      },
+      ext_rotation: {
+        badge: 'Rotator Cuff',
+        cues: ['Pin a rolled towel gently between your elbow and ribs.', 'Rotate forearm smoothly upward without rolling your torso back.']
+      },
+      neck_curl: {
+        badge: 'Neck Flexion',
+        cues: ['Tuck chin toward chest smoothly—no jerking or bouncing.', 'Use light load and slow, controlled reps.']
+      },
+      neck_extension: {
+        badge: 'Neck Extension',
+        cues: ['Extend head upward smoothly while keeping upper back still.', 'Pause gently at the top and lower with full control.']
+      },
+      squat: {
+        badge: 'Knee-Dominant Squat',
+        cues: ['Screw feet into the floor and push knees outward over toes.', 'Brace 360°, lower smoothly to depth, and drive up evenly.']
+      },
+      split_squat: {
+        badge: 'Unilateral Squat',
+        cues: ['Keep front foot flat and torso tall or slightly leaned forward.', 'Drop back knee straight down under control and drive through front mid-foot.']
+      },
+      leg_extension: {
+        badge: 'Quad Isolation',
+        cues: ['Lock hips into the seat by holding the side handles.', 'Extend fully, hold 1 full second at the top, and lower slowly.']
+      },
+      leg_curl: {
+        badge: 'Hamstring Isolation',
+        cues: ['Keep thighs pinned under the pad and toes pulled slightly up.', 'Curl heels smoothly under the seat and control the eccentric.']
+      },
+      hip_adduction: {
+        badge: 'Hip Adduction',
+        cues: ['Sit tall and bring knees together smoothly without swinging.', 'Take a slow 3-second count as the pads open back out.']
+      },
+      hip_abduction: {
+        badge: 'Hip Abduction',
+        cues: ['Lean slightly forward from the hips to emphasize glutes.', 'Drive knees outward smoothly, pause briefly, and control the return.']
+      },
+      hip_ext_rot: {
+        badge: 'Hip External Rotation',
+        cues: ['Keep pelvis steady so motion comes purely from the hip socket.', 'Rotate knee/hip outward cleanly and hold peak tension for 1 second.']
+      },
+      hanging_leg_raise: {
+        badge: 'Core & Hip Flexors',
+        cues: ['Eliminate swinging before starting each rep.', 'Curl your pelvis upward toward your ribs at the top.']
+      },
+      calf_tib: {
+        badge: 'Lower Leg Superset',
+        cues: ['Use full range of motion with a brief pause at peak contraction.', 'Control the lowering phase—avoid bouncing out of the bottom.']
+      },
+      chest_fly: {
+        badge: 'Horizontal Adduction',
+        cues: ['Keep a slight, fixed bend in your elbows throughout.', 'Sweep arms together in a wide hug and feel a controlled stretch on return.']
+      },
+      triceps_oh: {
+        badge: 'Overhead Triceps',
+        cues: ['Keep upper arms locked in place beside your head.', 'Get a deep stretch behind the head, then extend elbows cleanly.']
+      },
+      pallof_press: {
+        badge: 'Anti-Rotation Core',
+        cues: ['Brace abs and glutes so the cable cannot twist your torso.', 'Press handle straight out from sternum, pause 1–2s, and return slowly.']
+      },
+      y_raise: {
+        badge: 'Lower Traps & Posture',
+        cues: ['Raise thumbs-up in a wide "Y" path (~30–45° from midline).', 'Keep shoulders down away from ears and pause at the top.']
+      },
+      rear_delt_fly: {
+        badge: 'Rear Delts',
+        cues: ['Sweep arm down and across at ~45° rather than shrugging up.', 'Focus on pulling the humerus back, not pinching traps.']
+      },
+      bicep_curl: {
+        badge: 'Arms & Forearms',
+        cues: ['Keep elbows pinned slightly behind your torso on incline curls.', 'Curl smoothly without swinging shoulders, then lower under control.']
+      },
+      cable_crunch: {
+        badge: 'Spinal Flexion',
+        cues: ['Keep hips locked in place—round your ribs down toward your pelvis.', 'Exhale at peak crunch and return slowly without arching low back.']
+      },
+      hinge_rdl: {
+        badge: 'Hip Hinge',
+        cues: ['Unlock knees slightly and push hips straight back with a flat spine.', 'Keep weight close to legs until hamstrings stretch, then drive hips forward.']
+      },
+      ab_rollout: {
+        badge: 'Anti-Extension Core',
+        cues: ['Tuck tailbone slightly (posterior pelvic tilt) before rolling out.', 'Go only as far as you can keep your lower back from sagging.']
+      },
+      generic: {
+        badge: 'Controlled Tempo',
+        cues: ['Move smoothly through a pain-free, full range of motion.', 'Control the lowering phase (2–3s) and pause briefly at peak contraction.']
+      }
+    };
+
+    function getDemoKey(ex) {
+      if (EXERCISE_DEMO_MAP[ex.id]) return EXERCISE_DEMO_MAP[ex.id];
+      const n = (ex.name || '').toLowerCase();
+      if (n.includes('incline') && n.includes('press')) return 'press_incline';
+      if (n.includes('bench') || n.includes('chest press')) return 'press_flat';
+      if (n.includes('overhead') && n.includes('press')) return 'overhead_press';
+      if (n.includes('row')) return 'row_horizontal';
+      if (n.includes('pull-up') || n.includes('pullup') || n.includes('pulldown')) return 'vertical_pull';
+      if (n.includes('lateral')) return 'lateral_raise';
+      if (n.includes('face pull')) return 'face_pull';
+      if (n.includes('y-raise') || n.includes('y raise')) return 'y_raise';
+      if (n.includes('rear') || n.includes('reverse fly')) return 'rear_delt_fly';
+      if (n.includes('fly') || n.includes('crossover')) return 'chest_fly';
+      if (n.includes('tricep')) return 'triceps_oh';
+      if (n.includes('bicep') || (n.includes('curl') && !n.includes('leg') && !n.includes('neck'))) return 'bicep_curl';
+      if (n.includes('leg curl')) return 'leg_curl';
+      if (n.includes('leg extension')) return 'leg_extension';
+      if (n.includes('split squat') || n.includes('lunge')) return 'split_squat';
+      if (n.includes('squat')) return 'squat';
+      if (n.includes('deadlift') || n.includes('rdl') || n.includes('hinge')) return 'hinge_rdl';
+      if (n.includes('adduct')) return 'hip_adduction';
+      if (n.includes('abduct')) return 'hip_abduction';
+      if (n.includes('calf') || n.includes('tibialis')) return 'calf_tib';
+      if (n.includes('neck')) return n.includes('ext') ? 'neck_extension' : 'neck_curl';
+      if (n.includes('pallof')) return 'pallof_press';
+      if (n.includes('rollout') || n.includes('wheel')) return 'ab_rollout';
+      if (n.includes('crunch') || n.includes('sit-up')) return 'cable_crunch';
+      if (n.includes('leg raise')) return 'hanging_leg_raise';
+      return 'generic';
+    }
+
+    function renderDemoSVG(key) {
+      const teal = '#14b8a6';
+      const amber = '#f59e0b';
+      const muted = 'currentColor';
+
+      switch (key) {
+        case 'press_flat':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <line x1="40" y1="145" x2="240" y2="145" stroke="${muted}" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+              <rect x="62" y="118" width="150" height="10" rx="5" fill="${muted}" opacity="0.35"/>
+              <line x1="85" y1="128" x2="85" y2="145" stroke="${muted}" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+              <line x1="190" y1="128" x2="190" y2="145" stroke="${muted}" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="84" cy="105" r="11" fill="${muted}" opacity="0.85"/>
+              <line x1="96" y1="110" x2="178" y2="110" stroke="${muted}" stroke-width="10" stroke-linecap="round"/>
+              <line x1="178" y1="110" x2="212" y2="114" stroke="${muted}" stroke-width="8" stroke-linecap="round"/>
+              <line x1="212" y1="114" x2="212" y2="143" stroke="${muted}" stroke-width="7" stroke-linecap="round"/>
+              <g class="anim-press-y">
+                <line x1="122" y1="108" x2="122" y2="82" stroke="${teal}" stroke-width="7" stroke-linecap="round"/>
+                <circle cx="122" cy="80" r="13" fill="none" stroke="${teal}" stroke-width="4.5"/>
+                <circle cx="122" cy="80" r="4" fill="${amber}"/>
+              </g>
+              <path d="M150 96 L150 54 M144 60 L150 54 L156 60" fill="none" stroke="${amber}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+            </svg>`;
+
+        case 'press_incline':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <line x1="40" y1="150" x2="240" y2="150" stroke="${muted}" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+              <line x1="78" y1="90" x2="154" y2="132" stroke="${muted}" stroke-opacity="0.35" stroke-width="10" stroke-linecap="round"/>
+              <line x1="154" y1="132" x2="194" y2="132" stroke="${muted}" stroke-opacity="0.35" stroke-width="10" stroke-linecap="round"/>
+              <circle cx="88" cy="76" r="11" fill="${muted}" opacity="0.85"/>
+              <line x1="98" y1="86" x2="156" y2="120" stroke="${muted}" stroke-width="10" stroke-linecap="round"/>
+              <line x1="156" y1="120" x2="196" y2="120" stroke="${muted}" stroke-width="8" stroke-linecap="round"/>
+              <line x1="196" y1="120" x2="202" y2="148" stroke="${muted}" stroke-width="7" stroke-linecap="round"/>
+              <g class="anim-incline-press">
+                <line x1="116" y1="95" x2="126" y2="70" stroke="${teal}" stroke-width="7" stroke-linecap="round"/>
+                <rect x="114" y="60" width="24" height="10" rx="4" fill="${teal}"/>
+                <circle cx="126" cy="65" r="3.5" fill="${amber}"/>
+              </g>
+              <path d="M156 88 L168 48 M161 52 L168 48 L172 56" fill="none" stroke="${amber}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+            </svg>`;
+
+        case 'overhead_press':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <line x1="50" y1="155" x2="230" y2="155" stroke="${muted}" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+              <rect x="115" y="128" width="50" height="8" rx="4" fill="${muted}" opacity="0.35"/>
+              <circle cx="140" cy="68" r="12" fill="${muted}" opacity="0.85"/>
+              <line x1="140" y1="82" x2="140" y2="126" stroke="${muted}" stroke-width="12" stroke-linecap="round"/>
+              <g class="anim-press-y">
+                <path d="M104 88 L104 72 M176 88 L176 72" stroke="${teal}" stroke-width="7" stroke-linecap="round"/>
+                <line x1="104" y1="88" x2="132" y2="88" stroke="${teal}" stroke-width="6" stroke-linecap="round"/>
+                <line x1="148" y1="88" x2="176" y2="88" stroke="${teal}" stroke-width="6" stroke-linecap="round"/>
+                <rect x="92" y="64" width="24" height="9" rx="4" fill="${amber}"/>
+                <rect x="164" y="64" width="24" height="9" rx="4" fill="${amber}"/>
+              </g>
+            </svg>`;
+
+        case 'row_horizontal':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <line x1="40" y1="150" x2="240" y2="150" stroke="${muted}" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+              <rect x="214" y="62" width="12" height="88" rx="4" fill="${muted}" opacity="0.3"/>
+              <circle cx="100" cy="62" r="11" fill="${muted}" opacity="0.85"/>
+              <line x1="100" y1="76" x2="100" y2="126" stroke="${muted}" stroke-width="11" stroke-linecap="round"/>
+              <line x1="100" y1="126" x2="164" y2="126" stroke="${muted}" stroke-width="8" stroke-linecap="round"/>
+              <line x1="164" y1="126" x2="180" y2="148" stroke="${muted}" stroke-width="7" stroke-linecap="round"/>
+              <line x1="145" y1="96" x2="216" y2="96" stroke="${amber}" stroke-width="2.5" stroke-dasharray="5 4" opacity="0.7"/>
+              <g class="anim-row-pull">
+                <line x1="104" y1="88" x2="158" y2="96" stroke="${teal}" stroke-width="8" stroke-linecap="round"/>
+                <rect x="155" y="88" width="8" height="16" rx="3" fill="${amber}"/>
+              </g>
+            </svg>`;
+
+        case 'vertical_pull':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <line x1="70" y1="26" x2="210" y2="26" stroke="${muted}" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="140" cy="84" r="12" fill="${muted}" opacity="0.85"/>
+              <line x1="140" y1="98" x2="140" y2="150" stroke="${muted}" stroke-width="13" stroke-linecap="round"/>
+              <g class="anim-pull-down">
+                <line x1="92" y1="42" x2="188" y2="42" stroke="${amber}" stroke-width="5" stroke-linecap="round"/>
+                <path d="M98 42 L112 78 L134 98 M182 42 L168 78 L146 98" fill="none" stroke="${teal}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </svg>`;
+
+        case 'lateral_raise':
+        case 'rear_delt_fly':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <line x1="60" y1="160" x2="220" y2="160" stroke="${muted}" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="140" cy="48" r="12" fill="${muted}" opacity="0.85"/>
+              <line x1="140" y1="62" x2="140" y2="114" stroke="${muted}" stroke-width="13" stroke-linecap="round"/>
+              <line x1="133" y1="114" x2="128" y2="158" stroke="${muted}" stroke-width="7" stroke-linecap="round"/>
+              <line x1="147" y1="114" x2="152" y2="158" stroke="${muted}" stroke-width="7" stroke-linecap="round"/>
+              <g class="anim-arm-left" style="transform-origin: 132px 72px;">
+                <line x1="132" y1="72" x2="124" y2="116" stroke="${teal}" stroke-width="7" stroke-linecap="round"/>
+                <circle cx="123" cy="120" r="6" fill="${amber}"/>
+              </g>
+              <g class="anim-arm-right" style="transform-origin: 148px 72px;">
+                <line x1="148" y1="72" x2="156" y2="116" stroke="${teal}" stroke-width="7" stroke-linecap="round"/>
+                <circle cx="157" cy="120" r="6" fill="${amber}"/>
+              </g>
+            </svg>`;
+
+        case 'y_raise':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <circle cx="140" cy="68" r="12" fill="${muted}" opacity="0.85"/>
+              <line x1="140" y1="82" x2="140" y2="146" stroke="${muted}" stroke-width="13" stroke-linecap="round"/>
+              <g class="anim-y-left" style="transform-origin: 132px 92px;">
+                <line x1="132" y1="92" x2="124" y2="136" stroke="${teal}" stroke-width="7" stroke-linecap="round"/>
+                <circle cx="123" cy="140" r="5.5" fill="${amber}"/>
+              </g>
+              <g class="anim-y-right" style="transform-origin: 148px 92px;">
+                <line x1="148" y1="92" x2="156" y2="136" stroke="${teal}" stroke-width="7" stroke-linecap="round"/>
+                <circle cx="157" cy="140" r="5.5" fill="${amber}"/>
+              </g>
+            </svg>`;
+
+        case 'face_pull':
+        case 'ext_rotation':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <line x1="50" y1="152" x2="230" y2="152" stroke="${muted}" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="110" cy="62" r="12" fill="${muted}" opacity="0.85"/>
+              <line x1="110" y1="76" x2="110" y2="148" stroke="${muted}" stroke-width="12" stroke-linecap="round"/>
+              <line x1="116" y1="92" x2="150" y2="92" stroke="${muted}" stroke-width="8" stroke-linecap="round"/>
+              <g class="anim-ext-rot" style="transform-origin: 150px 92px;">
+                <line x1="150" y1="92" x2="188" y2="92" stroke="${teal}" stroke-width="7.5" stroke-linecap="round"/>
+                <circle cx="192" cy="92" r="6" fill="${amber}"/>
+              </g>
+              <path d="M185 112 A42 42 0 0 0 170 55" fill="none" stroke="${amber}" stroke-width="2.5" stroke-dasharray="4 4" opacity="0.75"/>
+            </svg>`;
+
+        case 'squat':
+        case 'split_squat':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <line x1="40" y1="155" x2="240" y2="155" stroke="${muted}" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+              <line x1="145" y1="153" x2="156" y2="118" stroke="${muted}" stroke-width="8" stroke-linecap="round"/>
+              <g class="anim-squat">
+                <circle cx="136" cy="40" r="11" fill="${muted}" opacity="0.85"/>
+                <line x1="134" y1="53" x2="120" y2="94" stroke="${muted}" stroke-width="11" stroke-linecap="round"/>
+                <line x1="120" y1="94" x2="156" y2="104" stroke="${teal}" stroke-width="9" stroke-linecap="round"/>
+                <circle cx="128" cy="56" r="10" fill="none" stroke="${amber}" stroke-width="4"/>
+              </g>
+            </svg>`;
+
+        case 'hinge_rdl':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <line x1="40" y1="156" x2="240" y2="156" stroke="${muted}" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+              <line x1="128" y1="100" x2="132" y2="154" stroke="${muted}" stroke-width="9" stroke-linecap="round"/>
+              <g class="anim-hinge" style="transform-origin: 128px 100px;">
+                <line x1="128" y1="100" x2="128" y2="52" stroke="${teal}" stroke-width="11" stroke-linecap="round"/>
+                <circle cx="128" cy="38" r="11" fill="${muted}" opacity="0.85"/>
+                <line x1="134" y1="62" x2="154" y2="104" stroke="${teal}" stroke-width="6" stroke-linecap="round"/>
+                <circle cx="155" cy="110" r="8" fill="${amber}"/>
+              </g>
+            </svg>`;
+
+        case 'leg_extension':
+        case 'leg_curl':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <line x1="40" y1="155" x2="240" y2="155" stroke="${muted}" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+              <line x1="88" y1="64" x2="88" y2="112" stroke="${muted}" stroke-opacity="0.35" stroke-width="8" stroke-linecap="round"/>
+              <line x1="88" y1="112" x2="148" y2="112" stroke="${muted}" stroke-opacity="0.35" stroke-width="8" stroke-linecap="round"/>
+              <circle cx="102" cy="54" r="11" fill="${muted}" opacity="0.85"/>
+              <line x1="102" y1="68" x2="102" y2="104" stroke="${muted}" stroke-width="11" stroke-linecap="round"/>
+              <line x1="102" y1="104" x2="152" y2="104" stroke="${muted}" stroke-width="9" stroke-linecap="round"/>
+              <g class="${key === 'leg_extension' ? 'anim-leg-ext' : 'anim-leg-curl'}" style="transform-origin: 152px 104px;">
+                <line x1="152" y1="104" x2="152" y2="148" stroke="${teal}" stroke-width="8" stroke-linecap="round"/>
+                <circle cx="152" cy="144" r="7" fill="${amber}"/>
+              </g>
+            </svg>`;
+
+        case 'hip_adduction':
+        case 'hip_abduction':
+        case 'hip_ext_rot':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <text x="140" y="28" text-anchor="middle" font-size="11" font-weight="600" fill="${muted}" opacity="0.55">TOP-DOWN HIP VIEW</text>
+              <rect x="108" y="120" width="64" height="24" rx="12" fill="${muted}" opacity="0.45"/>
+              <g class="anim-hip-left" style="transform-origin: 122px 128px;">
+                <line x1="122" y1="128" x2="112" y2="62" stroke="${teal}" stroke-width="10" stroke-linecap="round"/>
+                <circle cx="111" cy="58" r="6" fill="${amber}"/>
+              </g>
+              <g class="anim-hip-right" style="transform-origin: 158px 128px;">
+                <line x1="158" y1="128" x2="168" y2="62" stroke="${teal}" stroke-width="10" stroke-linecap="round"/>
+                <circle cx="169" cy="58" r="6" fill="${amber}"/>
+              </g>
+            </svg>`;
+
+        case 'hanging_leg_raise':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <line x1="90" y1="22" x2="190" y2="22" stroke="${muted}" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+              <line x1="124" y1="22" x2="124" y2="58" stroke="${muted}" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="124" cy="52" r="10" fill="${muted}" opacity="0.85"/>
+              <line x1="124" y1="64" x2="124" y2="106" stroke="${muted}" stroke-width="11" stroke-linecap="round"/>
+              <g class="anim-leg-raise" style="transform-origin: 124px 106px;">
+                <line x1="124" y1="106" x2="124" y2="156" stroke="${teal}" stroke-width="9" stroke-linecap="round"/>
+                <circle cx="124" cy="158" r="5" fill="${amber}"/>
+              </g>
+            </svg>`;
+
+        case 'bicep_curl':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <circle cx="120" cy="48" r="12" fill="${muted}" opacity="0.85"/>
+              <line x1="120" y1="62" x2="120" y2="138" stroke="${muted}" stroke-width="12" stroke-linecap="round"/>
+              <line x1="124" y1="74" x2="124" y2="112" stroke="${muted}" stroke-width="8" stroke-linecap="round"/>
+              <g class="anim-bicep-curl" style="transform-origin: 124px 112px;">
+                <line x1="124" y1="112" x2="162" y2="118" stroke="${teal}" stroke-width="7.5" stroke-linecap="round"/>
+                <circle cx="166" cy="118" r="7" fill="${amber}"/>
+              </g>
+            </svg>`;
+
+        case 'triceps_oh':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <circle cx="136" cy="72" r="12" fill="${muted}" opacity="0.85"/>
+              <line x1="136" y1="86" x2="136" y2="152" stroke="${muted}" stroke-width="12" stroke-linecap="round"/>
+              <line x1="138" y1="92" x2="146" y2="54" stroke="${muted}" stroke-width="8" stroke-linecap="round"/>
+              <g class="anim-triceps-oh" style="transform-origin: 146px 54px;">
+                <line x1="146" y1="54" x2="146" y2="20" stroke="${teal}" stroke-width="7.5" stroke-linecap="round"/>
+                <circle cx="146" cy="18" r="6" fill="${amber}"/>
+              </g>
+            </svg>`;
+
+        case 'chest_fly':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <text x="140" y="28" text-anchor="middle" font-size="11" font-weight="600" fill="${muted}" opacity="0.55">TOP-DOWN FLY ARC</text>
+              <rect x="112" y="106" width="56" height="24" rx="12" fill="${muted}" opacity="0.45"/>
+              <circle cx="140" cy="118" r="11" fill="${muted}" opacity="0.85"/>
+              <g class="anim-fly-left" style="transform-origin: 118px 114px;">
+                <path d="M118 114 Q84 94 110 62" fill="none" stroke="${teal}" stroke-width="8" stroke-linecap="round"/>
+                <circle cx="110" cy="60" r="6" fill="${amber}"/>
+              </g>
+              <g class="anim-fly-right" style="transform-origin: 162px 114px;">
+                <path d="M162 114 Q196 94 170 62" fill="none" stroke="${teal}" stroke-width="8" stroke-linecap="round"/>
+                <circle cx="170" cy="60" r="6" fill="${amber}"/>
+              </g>
+            </svg>`;
+
+        case 'neck_curl':
+        case 'neck_extension':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <rect x="110" y="114" width="110" height="12" rx="6" fill="${muted}" opacity="0.35"/>
+              <line x1="114" y1="104" x2="210" y2="104" stroke="${muted}" stroke-width="12" stroke-linecap="round"/>
+              <g class="${key === 'neck_curl' ? 'anim-neck-flex' : 'anim-neck-ext'}" style="transform-origin: 112px 104px;">
+                <line x1="112" y1="104" x2="88" y2="104" stroke="${teal}" stroke-width="8" stroke-linecap="round"/>
+                <circle cx="78" cy="100" r="14" fill="${teal}"/>
+                <circle cx="76" cy="84" r="5" fill="${amber}"/>
+              </g>
+            </svg>`;
+
+        case 'calf_tib':
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <line x1="50" y1="152" x2="230" y2="152" stroke="${muted}" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+              <g class="anim-calf-raise">
+                <circle cx="140" cy="40" r="11" fill="${muted}" opacity="0.85"/>
+                <line x1="140" y1="54" x2="140" y2="104" stroke="${muted}" stroke-width="11" stroke-linecap="round"/>
+                <line x1="140" y1="104" x2="140" y2="144" stroke="${teal}" stroke-width="8" stroke-linecap="round"/>
+                <line x1="138" y1="146" x2="162" y2="146" stroke="${amber}" stroke-width="6" stroke-linecap="round"/>
+              </g>
+            </svg>`;
+
+        case 'ab_rollout':
+        case 'pallof_press':
+        case 'cable_crunch':
+        default:
+          return `
+            <svg viewBox="0 0 280 180" class="w-full h-full max-w-[280px]">
+              <line x1="40" y1="146" x2="240" y2="146" stroke="${muted}" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round"/>
+              <line x1="78" y1="142" x2="108" y2="112" stroke="${muted}" stroke-width="9" stroke-linecap="round"/>
+              <g class="anim-rollout">
+                <line x1="108" y1="112" x2="152" y2="86" stroke="${teal}" stroke-width="10" stroke-linecap="round"/>
+                <circle cx="160" cy="76" r="10" fill="${muted}" opacity="0.85"/>
+                <line x1="148" y1="90" x2="164" y2="136" stroke="${teal}" stroke-width="7" stroke-linecap="round"/>
+                <circle cx="166" cy="138" r="9" fill="none" stroke="${amber}" stroke-width="4"/>
+              </g>
+            </svg>`;
+      }
+    }
+
+    function openDemoModal(exId) {
+      const ex = getExercisesForDay(state.currentDay).find(e => e.id === exId);
+      if (!ex) return;
+
+      activeDemoExercise = ex;
+      demoPaused = false;
+
+      const key = getDemoKey(ex);
+      const meta = DEMO_META[key] || DEMO_META.generic;
+
+      document.getElementById('demo-badge').textContent = meta.badge;
+      document.getElementById('demo-title').textContent = ex.name;
+
+      const stageWrap = document.getElementById('demo-stage-wrap');
+      stageWrap.classList.remove('demo-paused');
+      document.getElementById('btn-demo-pause').textContent = 'Pause';
+      document.getElementById('demo-svg-container').innerHTML = renderDemoSVG(key);
+
+      const cuesHtml = [];
+      if (ex.cue) {
+        cuesHtml.push(`<div class="pl-3 py-2 rounded-xl border-l-4 border-amber-500 bg-amber-500/10 text-slate-700 dark:text-slate-200"><span class="font-bold text-amber-700 dark:text-amber-300">Your Setup Cue:</span> ${escapeHtml(ex.cue)}</div>`);
+      }
+      meta.cues.forEach(c => {
+        cuesHtml.push(`<div class="flex items-start gap-2"><span class="text-teal-500 font-bold">•</span><span>${escapeHtml(c)}</span></div>`);
+      });
+      document.getElementById('demo-cues').innerHTML = cuesHtml.join('');
+
+      const modal = document.getElementById('demo-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeDemoModal() {
+      const modal = document.getElementById('demo-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      activeDemoExercise = null;
+    }
+
+    function toggleDemoPause() {
+      demoPaused = !demoPaused;
+      const stageWrap = document.getElementById('demo-stage-wrap');
+      const btn = document.getElementById('btn-demo-pause');
+      if (demoPaused) {
+        stageWrap.classList.add('demo-paused');
+        btn.textContent = 'Play';
+      } else {
+        stageWrap.classList.remove('demo-paused');
+        btn.textContent = 'Pause';
+      }
+    }
+
+    function openYouTubeDemo() {
+      if (!activeDemoExercise) return;
+      const cleanName = activeDemoExercise.name.replace(/\([^)]*\)/g, '').trim();
+      const query = encodeURIComponent(`${cleanName} proper form short`);
+      window.open(`https://www.youtube.com/results?search_query=${query}`, '_blank', 'noopener,noreferrer');
     }
 
     // =========================================================================
